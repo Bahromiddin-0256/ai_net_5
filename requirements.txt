@@ -1,0 +1,13 @@
+# NLP Tahlil uchun kerakli kutubxonalar
+
+# spaCy - asosiy NLP kutubxonasi
+spacy>=3.7.0
+
+# NLTK - tabiiy tilga qayta ishlov berish kutubxonasi
+nltk>=3.8.0
+
+# Pandas - ma'lumotlarni boshqarish
+pandas>=2.0.0
+
+# openpyxl - Excel fayllari bilan ishlash uchun
+openpyxl>=3.1.0
